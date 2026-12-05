@@ -1,2 +1,1 @@
-# Tina
-Is and xr
+ho ji ko num 
