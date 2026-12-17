@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <title>Still — Focus Timer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Still home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>still</span>
+        </a>
+        <button class="icon-button" id="soundButton" type="button" aria-label="Turn ambient sound on" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5Zm4.2 3.2a5.5 5.5 0 0 1 0 7.6M17.8 5.5a9 9 0 0 1 0 13" />
+          </svg>
+        </button>
+      </header>
+
+      <section class="timer-panel" aria-labelledby="modeLabel">
+        <div class="mode-switch" aria-label="Timer mode">
+          <button class="mode active" type="button" data-mode="focus">Focus</button>
+          <button class="mode" type="button" data-mode="short">Short break</button>
+          <button class="mode" type="button" data-mode="long">Long break</button>
+        </div>
+
+        <h1 class="sr-only" id="modeLabel">Focus timer</h1>
+        <div class="timer" id="timer" aria-live="polite">25:00</div>
+
+        <div class="controls">
+          <button class="control secondary" id="resetButton" type="button" aria-label="Reset timer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.5 9A8 8 0 1 1 6 17.5M4.5 9V4.5M4.5 9H9" />
+            </svg>
+          </button>
+          <button class="control primary" id="startButton" type="button">
+            <span id="startLabel">Start</span>
+          </button>
+          <button class="control secondary" id="skipButton" type="button" aria-label="Skip timer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 5 9 7-9 7V5Zm11 0v14" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="session-card" aria-label="Today's focus">
+        <div>
+          <p class="eyebrow">Today</p>
+          <p class="session-count"><strong id="sessionCount">0</strong> <span id="sessionLabel">sessions</span></p>
+        </div>
+        <div class="dots" id="dots" aria-label="Completed sessions"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
