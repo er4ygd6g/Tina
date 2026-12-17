@@ -3,60 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111111" />
-    <title>Still — Focus Timer</title>
+    <meta name="theme-color" content="#090d0c" />
+    <meta name="description" content="Tensact Labs is an independent research, engineering, and venture development organization." />
+    <title>Tensact Labs — Research. Engineering. Innovation.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="app">
-      <header class="topbar">
-        <a class="brand" href="#" aria-label="Still home">
-          <span class="brand-mark" aria-hidden="true"></span>
-          <span>still</span>
-        </a>
-        <button class="icon-button" id="soundButton" type="button" aria-label="Turn ambient sound on" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M11 5 6.8 8.5H3.5v7h3.3L11 19V5Zm4.2 3.2a5.5 5.5 0 0 1 0 7.6M17.8 5.5a9 9 0 0 1 0 13" />
-          </svg>
-        </button>
-      </header>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Tensact Labs home">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Tensact<span>Labs</span></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#mandate">Mandate</a>
+        <a href="#pillars">Work</a>
+        <a href="#pathways">Approach</a>
+      </nav>
+      <a class="nav-contact" href="#contact">Initiate contact <span aria-hidden="true">↗</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
 
-      <section class="timer-panel" aria-labelledby="modeLabel">
-        <div class="mode-switch" aria-label="Timer mode">
-          <button class="mode active" type="button" data-mode="focus">Focus</button>
-          <button class="mode" type="button" data-mode="short">Short break</button>
-          <button class="mode" type="button" data-mode="long">Long break</button>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="kicker"><span>Independent research organization</span><span>Est. in formation</span></p>
+          <h1 id="hero-title">Research the unknown.<br /><em>Build the possible.</em></h1>
+          <p class="hero-intro">Tensact Labs investigates foundational technical problems, engineers original systems, and develops independent ventures from first principles.</p>
         </div>
+        <div class="hero-mark" aria-label="Tensact Labs monogram">
+          <svg viewBox="0 0 360 360" role="img">
+            <circle cx="180" cy="180" r="147" /><circle cx="180" cy="180" r="93" />
+            <path d="M180 33v294M33 180h294M76 76l208 208M284 76L76 284" />
+            <circle class="core" cx="180" cy="180" r="18" />
+          </svg>
+        </div>
+        <div class="hero-bottom"><span>Research</span><i></i><span>Engineering</span><i></i><span>Innovation</span></div>
+      </section>
 
-        <h1 class="sr-only" id="modeLabel">Focus timer</h1>
-        <div class="timer" id="timer" aria-live="polite">25:00</div>
-
-        <div class="controls">
-          <button class="control secondary" id="resetButton" type="button" aria-label="Reset timer">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M4.5 9A8 8 0 1 1 6 17.5M4.5 9V4.5M4.5 9H9" />
-            </svg>
-          </button>
-          <button class="control primary" id="startButton" type="button">
-            <span id="startLabel">Start</span>
-          </button>
-          <button class="control secondary" id="skipButton" type="button" aria-label="Skip timer">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="m5 5 9 7-9 7V5Zm11 0v14" />
-            </svg>
-          </button>
+      <section class="manifesto" id="mandate">
+        <div class="section-label"><span>01</span><p>Mandate</p></div>
+        <div class="manifesto-copy">
+          <p class="statement">Meaningful technological progress begins with intellectual curiosity, disciplined inquiry, and the willingness to solve difficult, underexplored problems.</p>
+          <div class="statement-detail">
+            <p>Tensact Labs is not a conventional software agency or a vendor confined to a single technology vertical. We participate directly in understanding, engineering, and advancing emerging technologies.</p>
+            <a class="text-link" href="#pillars">Explore our work <span>↓</span></a>
+          </div>
         </div>
       </section>
 
-      <section class="session-card" aria-label="Today's focus">
-        <div>
-          <p class="eyebrow">Today</p>
-          <p class="session-count"><strong id="sessionCount">0</strong> <span id="sessionLabel">sessions</span></p>
+      <section class="pillars" id="pillars">
+        <div class="section-label light"><span>02</span><p>Core pillars</p></div>
+        <div class="pillar-grid">
+          <article class="pillar featured">
+            <div class="pillar-number">01 / 04</div>
+            <div class="pillar-icon orbit" aria-hidden="true"><span></span></div>
+            <h2>Research</h2>
+            <p>Investigating complex technical challenges and developing higher-leverage approaches from first principles.</p>
+            <ul><li>Distributed systems</li><li>Cryptography &amp; security</li><li>Blockchain protocols</li><li>AI &amp; computation</li><li>Core infrastructure</li></ul>
+          </article>
+          <article class="pillar">
+            <div class="pillar-number">02 / 04</div>
+            <div class="pillar-icon lattice" aria-hidden="true"><span></span></div>
+            <h2>Engineering</h2>
+            <p>Translating theory into resilient, production-grade systems through disciplined experimentation and real-world validation.</p>
+            <span class="pillar-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="pillar">
+            <div class="pillar-number">03 / 04</div>
+            <div class="pillar-icon nodes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <h2>Collaboration</h2>
+            <p>A merit-based contributor ecosystem for researchers, engineers, designers, and domain specialists.</p>
+            <span class="pillar-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="pillar">
+            <div class="pillar-number">04 / 04</div>
+            <div class="pillar-icon ascent" aria-hidden="true"><span></span></div>
+            <h2>Ventures</h2>
+            <p>Hands-on technical execution and strategic support for promising external concepts and early-stage technology.</p>
+            <span class="pillar-arrow" aria-hidden="true">↗</span>
+          </article>
         </div>
-        <div class="dots" id="dots" aria-label="Completed sessions"></div>
+      </section>
+
+      <section class="pathways" id="pathways">
+        <div class="section-label"><span>03</span><p>Operating model</p></div>
+        <div class="pathway-heading"><h2>Four pathways.<br />One institutional purpose.</h2></div>
+        <div class="pathway-table">
+          <article><span class="pathway-index">I</span><h3>Internal R&amp;D</h3><p>Proprietary problem discovery, research, architecture, and systems engineering.</p><strong>Originating core technologies, protocols, and internal ventures</strong></article>
+          <article><span class="pathway-index">II</span><h3>External Contributions</h3><p>Structured participation by vetted independent builders and researchers.</p><strong>Accelerating active projects with transparent attribution</strong></article>
+          <article><span class="pathway-index">III</span><h3>Strategic Partnerships</h3><p>Joint initiatives with external research groups, institutions, and technology teams.</p><strong>Co-developing shared technical standards and systems</strong></article>
+          <article><span class="pathway-index">IV</span><h3>Venture Support</h3><p>Targeted technical, architectural, and strategic backing for external teams.</p><strong>Scaling promising projects under tailored agreements</strong></article>
+        </div>
+      </section>
+
+      <section class="closing" id="contact">
+        <div class="closing-grid" aria-hidden="true"></div>
+        <p class="kicker">Tensact Labs / Formation stage</p>
+        <h2>We are building the<br />institution to build what’s next.</h2>
+        <a class="contact-button" href="mailto:hello@tensactlabs.com"><span>Start a conversation</span><b aria-hidden="true">↗</b></a>
       </section>
     </main>
 
+    <footer>
+      <a class="brand footer-brand" href="#top"><span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span><span>Tensact<span>Labs</span></span></a>
+      <p>Research. Engineering. Innovation.</p>
+      <p>© <span id="year"></span> Tensact Labs</p>
+    </footer>
     <script src="app.js"></script>
   </body>
 </html>

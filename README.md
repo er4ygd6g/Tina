@@ -1,6 +1,6 @@
-# Still
+# Tensact Labs
 
-A quiet, dependency-free focus timer for 25-minute sessions and short or long breaks.
+A static, responsive institutional website for Tensact Labs based on its research, engineering, and venture development mandate.
 
 Open `index.html` in a browser, or serve the folder locally:
 
